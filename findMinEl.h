@@ -1,0 +1,1 @@
+int findMinEl(int *A, int n, int *count); 
