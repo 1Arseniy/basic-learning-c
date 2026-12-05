@@ -1,0 +1,1334 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.2)  5 DEC 2026 11:33
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex
+(/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:12: LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.12 \begin{center}
+                   
+You're in trouble here.  Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 12--12
+[] 
+ []
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character М (U+041C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 М
+       инистерство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Ми
+         нистерство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Мин
+           истерство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Мини
+             стерство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Минис
+               терство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character т (U+0442)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Минист
+                 ерство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министе
+                   рство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министер
+                     ство образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерс
+                       тво образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character т (U+0442)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерст
+                         во образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character в (U+0432)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерств
+                           о образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство
+                              образования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство о
+                                бразования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character б (U+0431)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство об
+                                  разования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство обр
+                                    азования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство обра
+                                      зования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character з (U+0437)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образ
+                                        ования Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образо
+                                          вания Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character в (U+0432)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образов
+                                            ания Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образова
+                                              ния Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образован
+                                                ия Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 Министерство образовани
+                                                  я Республики Б...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character я (U+044F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...�истерство образования
+                                                   Республики Бе...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character Р (U+0420)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...стерство образования Р
+                                                  еспублики Бел�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...терство образования Ре
+                                                  спублики Бела�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ерство образования Рес
+                                                  публики Белар�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character п (U+043F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...рство образования Респ
+                                                  ублики Белару�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character у (U+0443)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ство образования Респу
+                                                  блики Беларус�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character б (U+0431)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...тво образования Респуб
+                                                  лики Беларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character л (U+043B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...во образования Республ
+                                                  ики Беларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...о образования Республи
+                                                  ки Беларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character к (U+043A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ... образования Республик
+                                                  и Беларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...�бразования Республики
+                                                   Беларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character Б (U+0411)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...разования Республики Б
+                                                  еларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...азования Республики Бе
+                                                  ларусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character л (U+043B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...зования Республики Бел
+                                                  арусь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ования Республики Бела
+                                                  русь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...вания Республики Белар
+                                                  усь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character у (U+0443)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ания Республики Белару
+                                                  сь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ния Республики Беларус
+                                                  ь \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: Unicode character ь (U+044C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...ия Республики Беларусь
+                                                   \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:13: LaTeX Error: There's no line here to end.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.13 ...� Республики Беларусь \\
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character У (U+0423)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 У
+       чреждение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character ч (U+0447)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Уч
+         реждение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учр
+           еждение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учре
+             ждение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character ж (U+0436)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреж
+               дение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character д (U+0434)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учрежд
+                 ение образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учрежде
+                   ние образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учрежден
+                     ие образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждени
+                       е образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение
+                          образования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение о
+                            бразования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character б (U+0431)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение об
+                              разования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение обр
+                                азования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение обра
+                                  зования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character з (U+0437)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образ
+                                    ования \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образо
+                                      вания \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character в (U+0432)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образов
+                                        ания \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образова
+                                          ния \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образован
+                                            ия \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образовани
+                                              я \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: Unicode character я (U+044F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 Учреждение образования
+                                                 \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:14: LaTeX Error: There's no line here to end.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.14 ...реждение образования \\
+                                                  
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Command \guillemetleft unavailable in encoding .
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «
+       Гомельский государственный универси�...
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character Г (U+0413)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Г
+         омельский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Го
+           мельский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character м (U+043C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гом
+             ельский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гоме
+               льский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character л (U+043B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомел
+                 ьский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character ь (U+044C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомель
+                   ский государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельс
+                     кий государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character к (U+043A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельск
+                       ий государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельски
+                         й государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character й (U+0439)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский
+                            государственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character г (U+0433)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский г
+                              осударственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character о (U+043E)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский го
+                                сударственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский гос
+                                  ударственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character у (U+0443)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский госу
+                                    дарственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character д (U+0434)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский госуд
+                                      арственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character а (U+0430)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский госуда
+                                        рственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский государ
+                                          ственный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский государс
+                                            твенный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character т (U+0442)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский государст
+                                              венный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character в (U+0432)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский государств
+                                                енный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 «Гомельский государстве
+                                                  нный универси�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�мельский государствен
+                                                  ный университ�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�ельский государственн
+                                                  ый университе�...
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character ы (U+044B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�льский государственны
+                                                  й университет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character й (U+0439)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�ьский государственный
+                                                   университет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character у (U+0443)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...ский государственный у
+                                                  ниверситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character н (U+043D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...кий государственный ун
+                                                  иверситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...ий государственный уни
+                                                  верситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character в (U+0432)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...й государственный унив
+                                                  ерситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ... государственный униве
+                                                  рситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character р (U+0440)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�осударственный универ
+                                                  ситет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character с (U+0441)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�сударственный универс
+                                                  итет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character и (U+0438)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�ударственный универси
+                                                  тет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character т (U+0442)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�дарственный университ
+                                                  ет \\
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15: LaTeX Error: Unicode character е (U+0435)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.15 ...�арственный университе
+                                                  т \\
+(That makes 100 errors; please try again.) 
+Here is how much of TeX's memory you used:
+ 48 strings out of 467960
+ 857 string characters out of 5431789
+ 434951 words of memory out of 6000000
+ 29067 multiletter control sequences out of 15000+600000
+ 627721 words of font info for 40 fonts, out of 8000000 for 9000
+ 846 hyphenation exceptions out of 8191
+ 19i,1n,20p,187b,98s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex:15:  ==> Fatal error occurred, no output PDF file produced!

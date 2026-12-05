@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 //Выполнить задачу 2, используя для доступа к элементам массива указатели 
 // (операцию [ ] использовать нельзя).
 
@@ -39,7 +40,8 @@ int main() {
     
     fscanf(src, "%d", &arrLength);
 
-    int Arr[arrLength], count = 0;
+    int *Arr = (int *)malloc(arrLength * sizeof(int));
+    int count = 0;
     int *ptr;
     int *endPtr = Arr + arrLength;
 
@@ -81,6 +83,6 @@ int main() {
     }
 
     printf("\nКоличество вхождений минимального элемента = %d ", count);
-
+    free(Arr);
     return 0;
 }

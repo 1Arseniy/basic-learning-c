@@ -1,0 +1,13 @@
+# Fdb version 4
+["pdflatex"] 1796459604.31873 "/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex" "diary.pdf" "diary" 1796459604.47884 2
+  "/home/arseniy/basic-learning-c/practica-laTex-otchet/diary.tex" 1796459603.65641 10037 664213af5eedfc1ee65f7216af4c0c33 ""
+  "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1777593600 43785 66587115382950aca692b5f6e3c2fb74 ""
+  "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1796216994 3409062 98d89aea91c175f1e3bef7ddd2046d31 ""
+  "diary.aux" 1796459596.31796 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "diary.tex" 1796459603.65641 10037 664213af5eedfc1ee65f7216af4c0c33 ""
+  (generated)
+  "diary.aux"
+  "diary.fls"
+  "diary.log"
+  "diary.pdf"
+  (rewritten before read)
