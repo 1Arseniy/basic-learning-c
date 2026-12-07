@@ -4,8 +4,10 @@
 
 int main() {
     srand((unsigned)time(NULL));
+
     
     puts("Hайти количество строк матpицы, имеющих четную сумму элементов.");
+    puts("Выполнил Крутой А.И вариант 6 группа КФ-17");
     
     int arr[5][5];
     int Amin,Amax;
@@ -16,9 +18,7 @@ int main() {
     
     for(int i = 0; i < 5; i++) {
         for(int j = 0; j < 5; j++) {
-            int newAmin = Amin - 2;
-            int newAmax = Amax + 5;
-            arr[i][j] =  newAmin + rand() % (newAmax - newAmin + 1);
+            arr[i][j] =  Amin + rand() % (Amax - Amin + 1);
         }
     }
     
@@ -32,31 +32,34 @@ int main() {
     }
     
     printf("\n");
-
-
+    
+    
     int count = 0;
-
+    
     for(int i = 0; i < 5; i++) {
-     int sum = 0;
-
+        int sum = 0;
+        
         for(int j = 0; j < 5; j++) {
             sum += arr[i][j];
         }
         printf("\n Сумма = %d \n", sum);
         
         if (sum % 2 == 0) {
-           printf("сумма четная");
-           count++;
+            printf("сумма четная");
+            count++;
         } else {
-           printf("сумма нечетная");
+            printf("сумма нечетная");
         }
         
-
+        
     }
-
+    
     printf("\n Количество строк = %d\n", count);
-
+    
 }
 
 
 
+
+// int newAmin = Amin - 2;
+// int newAmax = Amax + 5;

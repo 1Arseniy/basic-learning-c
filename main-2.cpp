@@ -7,6 +7,7 @@ int main() {
     srand((unsigned)time(NULL));
 
     puts("Найти максимальный из элементов матpицы, pасположенных ниже главной диагонали.");
+    puts("Выполнил Крутой А.И вариант 6 группа КФ-17");
 
     int arr[4][4];
     int Amin,Amax;
@@ -18,7 +19,9 @@ int main() {
 
     for(int i = 0; i < 4; i++) {
         for(int j = 0; j < 4; j++) {
-          arr[i][j] =  Amin + rand() % (Amax - Amin + 1);
+            int newAmin = Amin - 2;
+            int newAmax = Amax + 5;
+          arr[i][j] =  newAmin + rand() % (newAmax - newAmin + 1);
         }
     }
     
