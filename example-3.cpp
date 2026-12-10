@@ -6,5 +6,7 @@ int main() {
     ch = getchar();
     printf("\n This symbol is: ");
     putchar(ch);
+
+    printf("\n");
     return 0;
 }
