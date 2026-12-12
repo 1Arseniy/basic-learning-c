@@ -78,7 +78,7 @@ int main() {
     for (ptr = Arr; ptr < endPtr; ptr++) {
         if(minEl == *ptr) {
           count++; 
-          printf("\nНомер минимального элемента = %d ", (ptr - Arr) + 1);          
+          printf("\n Номер минимального элемента = %d ", (ptr - Arr) + 1);          
         }
     }
 

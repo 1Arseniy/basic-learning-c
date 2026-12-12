@@ -46,7 +46,7 @@ int main() {
         }
     }
 
-    printf("\nКоличество вхождений минимального элемента = %d ", countMinElements);
+    printf("\n Количество вхождений минимального элемента = %d ", countMinElements);
 
     return 0;
 }

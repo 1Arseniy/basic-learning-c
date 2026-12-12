@@ -26,7 +26,7 @@
     keywordstyle=\color{blue},
     numberstyle=\tiny\color{mygray},
     stringstyle=\color{mymauve},
-    basicstyle=\ttfamily\small,
+    basicstyle=\ttfamily\footnotesize,
     breaklines=true,
     numbers=left,
     numbersep=8pt,
@@ -48,13 +48,15 @@
 
 \newcommand{\fullline}{\noindent\rule{\textwidth}{0.4pt}\par\vspace{0.3cm}}
 
-\newcommand{\myimage}[3]{
-    \begin{figure}[H]
-        \centering
-        \includegraphics[width=\textwidth, height=6.5cm, keepaspectratio]{#1}
-        \caption{#2}
-        \label{#3}
-    \end{figure}
+
+\newcommand{\myimage}[4]{%
+\begin{figure}[H]
+    \noindent\textbf{#1}\par\vspace{0.2cm}
+    \centering
+    \includegraphics[width=\textwidth, height=6.5cm, keepaspectratio]{#2}
+    \caption{#3}
+    \label{#4}
+\end{figure}
 }
 
 \begin{document}
@@ -148,17 +150,14 @@ out в функции main(). Память под массив должна вы
 
 \lstinputlisting{../Zadacza1_var6_v01.cpp}
 
-\textbf{Расчет 1}
 
-\myimage{./pictures/task-1.1.png}{Результат работы программы в консоли}{fig::task1}
+\myimage{Расчет 1}{./pictures/task-1.1.png}{Результат работы программы в консоли}{fig::task1}
 
-\textbf{Расчет 2}
 
-\myimage{./pictures/task-1.2.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 2}{./pictures/task-1.2.png}{Результат работы программы в консоли}{fig::task}
 
-\textbf{Расчет 3}
 
-\myimage{./pictures/task-1.3.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 3}{./pictures/task-1.3.png}{Результат работы программы в консоли}{fig::task}
 
 
 \textbf{Задача 2.}
@@ -168,18 +167,15 @@ out в функции main(). Память под массив должна вы
 
 \lstinputlisting{../Zadacza2_var6_v01.cpp}
 
-\textbf{Расчет 1}
 
-\myimage{./pictures/task-2.1.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 1}{./pictures/task-2.1.png}{Результат работы программы в консоли}{fig::task}
 
 
-\textbf{Расчет 2}
 
-\myimage{./pictures/task-2.2.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 2}{./pictures/task-2.2.png}{Результат работы программы в консоли}{fig::task}
 
-\textbf{Расчет 3}
 
-\myimage{./pictures/task-2.3.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 3}{./pictures/task-2.3.png}{Результат работы программы в консоли}{fig::task}
 
 
 \textbf{Задача 3.}Выполнить задачу 2, используя для доступа к элементам мас-
@@ -187,19 +183,16 @@ out в функции main(). Память под массив должна вы
 
 \lstinputlisting{../Zadacza3_var6_v01.cpp}
 
-\textbf{Расчет 1}
 
-\myimage{./pictures/task-3.1.png}{Результат работы программы в консоли}{fig::task}
-
-
-\textbf{Расчет 2}
-
-\myimage{./pictures/task-3.2.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 1}{./pictures/task-3.1.png}{Результат работы программы в консоли}{fig::task}
 
 
-\textbf{Расчет 3}
 
-\myimage{./pictures/task-3.3.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 2}{./pictures/task-3.2.png}{Результат работы программы в консоли}{fig::task}
+
+
+
+\myimage{Расчет 3}{./pictures/task-3.3.png}{Результат работы программы в консоли}{fig::task}
 
 \textbf{Задача 4.} Разработать программу обработки символьной информации. Дано слово. Определить, состоит ли слово из различных неповторяющих-
    ся символов.
@@ -207,18 +200,14 @@ out в функции main(). Память под массив должна вы
 
   \lstinputlisting{../Zadacza4_var6_v01.cpp}
 
-\textbf{Расчет 1}
 
-\myimage{./pictures/task-4.1.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 1}{./pictures/task-4.1.png}{Результат работы программы в консоли}{fig::task}
 
-\textbf{Расчет 2}
 
-\myimage{./pictures/task-4.2.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 2}{./pictures/task-4.2.png}{Результат работы программы в консоли}{fig::task}
 
-% \newpage
-\textbf{Расчет 3}
 
-\myimage{./pictures/task-4.3.png}{Результат работы программы в консоли}{fig::task}
+\myimage{Расчет 3}{./pictures/task-4.3.png}{Результат работы программы в консоли}{fig::task}
 
 \textbf{Задача 5.}
 Выполнить задачу 2 в виде двух единиц компиляции: один с-файл с
@@ -238,8 +227,8 @@ out в функции main(). Память под массив должна вы
     $ ./a.out test.in
 \end{lstlisting}
 
-\myimage{./pictures/task-5.1.png}{Результат работы программы в файле }{fig::task}
-\myimage{./pictures/task-5.2.png}{Результат работы программы в файле }{fig::task}
+\myimage{}{./pictures/task-5.1.png}{Результат работы программы в файле }{fig::task}
+\myimage{}{./pictures/task-5.2.png}{Результат работы программы в файле }{fig::task}
 
 \textbf{Расчет 2}
 
@@ -255,8 +244,8 @@ $ ./a.out
     $ ./a.out test.in
 \end{lstlisting}
 
-\myimage{./pictures/task-5.3.png}{Результат работы программы в файле }{fig::task}
-\myimage{./pictures/task-5.4.png}{Результат работы программы в файле }{fig::task}
+\myimage{}{./pictures/task-5.3.png}{Результат работы программы в файле }{fig::task}
+\myimage{}{./pictures/task-5.4.png}{Результат работы программы в файле }{fig::task}
 
 \section*{\centering Заключение}
 
