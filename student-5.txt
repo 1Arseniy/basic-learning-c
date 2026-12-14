@@ -1,0 +1,3 @@
+fullName=Михалевский Федор Иванович
+liveInGomel=0
+outOfTown=1

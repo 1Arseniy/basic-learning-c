@@ -1,0 +1,3 @@
+fullName=Новикова Алина Денисовна
+liveInGomel=0
+outOfTown=1

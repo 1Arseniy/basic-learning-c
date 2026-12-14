@@ -1,0 +1,3 @@
+fullName=Крутой Арсений Игоревич
+liveInGomel=0
+outOfTown=1

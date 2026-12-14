@@ -1,0 +1,3 @@
+fullName=Кондратьев Никита Николаевич
+liveInGomel=0
+outOfTown=1

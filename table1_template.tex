@@ -1,0 +1,133 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[landscape,left=7mm,right=7mm,top=8mm,bottom=8mm]{geometry}
+\usepackage{cmap}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{graphicx}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1}
+
+
+\newcommand{\hf}{\fontsize{7.5}{8.2}\selectfont}
+\newcommand{\rot}[2]{\rotatebox[origin=c]{90}{\parbox{#1}{\centering\hf #2}}}
+\newcommand{\Rthree}[1]{\multirow{3}{*}{\rot{38mm}{#1}}}
+\newcommand{\Rtwo}[1]{\multirow{2}{*}{\rot{29mm}{#1}}}
+\newcommand{\Rtwos}[1]{\multirow{2}{*}{\rot{29mm}{\fontsize{6}{6.6}\selectfont #1}}}
+\newcommand{\Mtwo}[1]{\multicolumn{2}{c|}{\rot{19mm}{#1}}}
+\newcommand{\Gr}[2]{\multicolumn{#1}{c|}{\footnotesize #2}}
+
+\newcolumntype{N}{>{\centering\arraybackslash\rule[-4mm]{0pt}{8mm}}m{5mm}}
+\newcolumntype{F}{>{\raggedright\arraybackslash\fontsize{7.5}{8.5}\selectfont}m{38mm}}
+\newcolumntype{C}{>{\centering\arraybackslash\small}m{6.3mm}}
+\newcommand{\spec}{|N|F|*{33}{C|}}
+
+\newcommand{\tablehdr}{%
+\hline
+% --- строка 1 ---
+\rule{0pt}{9mm}\multirow{3}{*}{\small №} & \multirow{3}{*}{\parbox{35mm}{\raggedright\small Ф.И.О.\\студента}}
+ & \Rthree{постоянно прожив. в г.~Гомеле}
+ & \Rthree{иногородние студенты}
+ & \Rthree{студенты, имеющие льготы (ЧАЭС)}
+ & \Rthree{студенты из числа иностр. гражд.}
+ & \Rthree{платная форма обучения}
+ & \Rthree{бюджетная форма обучения}
+ & \Rthree{студенты из многодетных семей (3 и более несоверш. детей)}
+ & \Rthree{из неполных семей (один родитель умер или родит. разведены)}
+ & \Gr{2}{Сироты}
+ & \Gr{4}{Инвалиды}
+ & \Gr{8}{Семейное положение}
+ & \Gr{7}{Студенты, проживающие в общежитии}
+ & \Rthree{достижения в спорте, науке, учебе, творчестве}
+ & \Rthree{член БРСМ}
+ & \Rthree{член профсоюза}
+ & \Rthree{участие в органах студенческого самоуправления} \\
+\cline{11-31}
+% --- строка 2 ---
+\rule{0pt}{20mm}&&&&&&&&&&
+ \Rtwos{Находящиеся на гособеспечении в университете}
+ & \Rtwos{дети военнослуж., погибших при исполн. воен. обяз.}
+ & \Rtwo{ребенок-инвалид}
+ & \Rtwo{инвалид I группы}
+ & \Rtwo{инвалид II группы}
+ & \Rtwo{инвалид III группы}
+ & \Rtwo{состоящие в браке}
+ & \Mtwo{супруг(а)-- студент ГГУ}
+ & \Mtwo{супруг(а)-- студент другого УВО}
+ & \Mtwo{супруг(а) не студент}
+ & \Rtwo{имеет детей, не состоит в браке}
+ & \Rtwo{платная форма обучения}
+ & \Rtwo{бюджетная форма обучения}
+ & \Rtwo{сироты}
+ & \Rtwo{инвалиды}
+ & \Rtwo{студенты, имеющие льготы (ЧАЭС)}
+ & \Rtwo{студенты из многодетных семей}
+ & \Rtwo{студенты из числа иностранных граждан}
+ &&&& \\
+\cline{18-23}
+% --- строка 3 ---
+\rule{0pt}{11mm}&&&&&&&&&&&&&&&&&
+ \rot{10mm}{имеет детей} & \rot{10mm}{нет детей}
+ & \rot{10mm}{имеет детей} & \rot{10mm}{нет детей}
+ & \rot{10mm}{имеет детей} & \rot{10mm}{нет детей}
+ &&&&&&&&&&&& \\
+\hline
+}
+
+% ---------- документ ----------
+\begin{document}
+
+\newcommand{\approval}{%
+\hfill\begin{minipage}{0.58\textwidth}
+\large УТВЕРЖДАЮ\\
+Заместитель декана по идеологической и воспитательной работе\\
+факультета \hspace{8mm}\underline{Косенок Н.С.\hspace{12mm}}\\[-1pt]
+\underline{\hspace{8mm}}\hspace{4mm}{\tiny (подпись)}\hspace{14mm}{\tiny (Ф.И.О.)}\\[2pt]
+\hspace{14mm}.09.2026
+\end{minipage}\hspace{6mm}\par}
+
+% ===== Страница 1 =====
+\approval
+\vspace{3mm}
+\begin{center}
+\large СОЦИАЛЬНО-ПЕДАГОГИЧЕСКАЯ ХАРАКТЕРИСТИКА\\
+учебной группы \underline{\ КФ-17\ } на 2026/2027 учебный год (по состоянию на 01.10.2026)
+\end{center}
+\vspace{1mm}
+
+\noindent\begin{tabular}{|N|F|*{33}{C|}}
+\tablehdr
+{{studentRows}}
+
+% & \textbf{ВСЕГО:} &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+\end{tabular}
+
+\vspace{14mm}
+\hspace{12mm}\large Куратор учебной группы \underline{\ \ \ КФ-17\ \ }\hspace{14mm}\underline{\hspace{42mm}}\hspace{6mm}\underline{\ \ Бабич К.С.\ }
+
+
+
+
+\end{document}
+% 3 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 4 & Кислов Станислав Васильевич &  &  &  &  &  & &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 5 & Кондратьев Никита Николаевич &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 6 & Крутой Арсений Игоревич &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 7 & Михалевский Федор Иванович &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 8 & Новикова Алина Денисовна &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 9 & Саламахин Владислав Александрович &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% 10 & Салянко Андрей Александрович &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\ \hline
+% \end{tabular}
+
+% \newpage
+
+% \noindent\begin{tabular}{|N|F|*{33}{C|}}
+% \tablehdr
+% 11 & Старовойтов Владислав Александрович &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & 1 & 1 &  \\ \hline
+% 12 & Старовойтова Инна Ивановна &  & 1 &  &  &  & 1 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & 1 & 1 &  \\ \hline
+% 13 & Цибулина Анна Александровна & 1 &  & 1 &  &  & 1 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  & 1 &  &  &  &  &  &  & 1 & 1 & 1 \\ \hline

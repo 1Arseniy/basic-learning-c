@@ -1,0 +1,3 @@
+fullName=Кислов Станислав Васильевич
+liveInGomel=0
+outOfTown=1

@@ -1,0 +1,3 @@
+fullName=Саламахин Владислав Александрович
+liveInGomel=0
+outOfTown=1

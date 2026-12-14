@@ -1,0 +1,3 @@
+fullName=Старовойтов Владислав Александрович
+liveInGomel=0
+outOfTown=1

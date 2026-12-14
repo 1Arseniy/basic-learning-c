@@ -1,0 +1,3 @@
+fullName=Иванов Иван Иванович
+liveInGomel=1
+outOfTown=0
