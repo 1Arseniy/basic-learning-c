@@ -3,31 +3,28 @@
 #include <cstdlib>
 
 
-const char STUDENT_COUNT = 11;
+const char STUDENT_COUNT = 13;
+const int COUNT_FLAGS = 33;
 const int USER_INFO_SIZE = 1024;
 
 
 struct Student {
     int id;
     char fullName[256];
-    int flags[2];
+    int flags[COUNT_FLAGS];
 };
 
 
-const char *fileNames[STUDENT_COUNT] = {"student-1.txt", "student-2.txt", "student-3.txt", "student-4.txt", "student-5.txt", "student-6.txt", "student-7.txt", "student-8.txt", "student-9.txt", "student-10.txt", "student-11.txt"};
+const char *fileNames[STUDENT_COUNT] = {"student-1.txt", "student-2.txt", "student-3.txt", "student-4.txt", "student-5.txt", "student-6.txt", "student-7.txt", "student-8.txt", "student-9.txt", "student-10.txt", "student-11.txt", "student-12.txt", "student-13.txt"};
 
-const char *fieldNames[2] = {"liveInGomel", "outOfTown"};
-
-const char *markerNames[2] = {"{{LIVE_IN_GOMEL}}", "{{OUT_OF_TOWN}}"};
-
-
+const char *fieldNames[COUNT_FLAGS] = {"liveInGomel", "outOfTown", "benefitsChernobyl", "foreignCitizen", "paidEducation", "freeEducation", "largeFamilyThreeChildren", "singleParentFamily", "orphansInProvisionUniversity", "orphansOfMilitaryPersonnel", "disabledChild", "disabledPersonGroupOne", "disabledPersonGroupTwo", "disabledPersonGroupThree", "married", "spouseStudentGSUHasChildren", "spouseStudentGSUNoneChildren", "spouseStudentSecondUVOHasChildren","spouseStudentSecondUVONoneChildren", "spouseNoneStudentHasChildren", "spouseNoneStudentNoneChildren", "hasChildrenNotMarried", "liveInDormitoryPaidEducation", "liveInDormitoryFreeEducation", "liveInDormitoryOrphans", "liveInDormitoryDisabled", "liveInDormitoryBenefitsChernobyl", "liveInDormitoryLargeFamily", "liveInDormitoryForeignCitizen", "achievementsInSportsScienceStudiesCreativity", "memberBRSM", "unionMember", "participationInStudentSelfGovernment"};
 
 
 int main () {
     struct Student students[STUDENT_COUNT]{};
     FILE *studentFile = NULL;
     char userInfo[USER_INFO_SIZE];
-    int totals[2]{};
+    int totals[COUNT_FLAGS]{};
     
     int fieldNamesSize =  sizeof(fieldNames) / sizeof(fieldNames[0]);
 
@@ -50,7 +47,6 @@ for (int i = 0; i < STUDENT_COUNT; i++) {
 
 
                if (strcmp(key, "fullName") == 0) {
-                // printf("%s", value);
                snprintf(students[i].fullName, sizeof(students[i].fullName), "%s", value);
                }
                
@@ -121,7 +117,7 @@ for (int i = 0; i < STUDENT_COUNT; i++) {
 
             fprintf(laTexFile, "& \\textbf{ВСЕГО:} ");
 
-            for (int i = 0; i < 2; i++) {
+            for (int i = 0; i < COUNT_FLAGS; i++) {
                 fprintf(laTexFile, "&");
 
                 fprintf(laTexFile, "%d", totals[i]);
@@ -155,16 +151,20 @@ for (int i = 0; i < STUDENT_COUNT; i++) {
   while (fgets(tableTemplate_2, sizeof(tableTemplate_2), laTexTemplateFile_2)) {
    int foundMarker  = 0;
 
-   for (int i = 0; i < 2; i++) {
-       const char *marker = markerNames[i];
+   for (int i = 0; i < fieldNamesSize; i++) {
+       const char *marker = fieldNames[i];
        char *position = strstr(tableTemplate_2, marker);
    
        if (position != NULL) {
            *position = '\0';
-   
+            
+           
+           
            fprintf(laTexFile_2, "%s", tableTemplate_2);
            fprintf(laTexFile_2, "%d", totals[i]);
            fprintf(laTexFile_2, "%s", position + strlen(marker));
+
+          
            foundMarker = 1;
            break;
        } 
@@ -180,11 +180,5 @@ for (int i = 0; i < STUDENT_COUNT; i++) {
 
    fclose(laTexTemplateFile_2);
    fclose(laTexFile_2);
-   
-
-
-
-
-
 
 }

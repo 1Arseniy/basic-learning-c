@@ -1,0 +1,3 @@
+fullName=Цибулина Анна Алексcdcdcdccdандровна 
+liveInGomel=0
+outOfTown=0

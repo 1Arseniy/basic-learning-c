@@ -1,0 +1,3 @@
+fullName=Старовойтова Иdedнна Ивановна 
+liveInGomel=0
+outOfTown=1
