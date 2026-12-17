@@ -7,57 +7,62 @@ struct Gas {
     float heatCapacityCal;
 };
 
-// void printfInfo(const char* contractorData) {
-//     printf("\n %s",contractorData);
-// }
-
 void printfInfo(const char* descriptionApp, const char* contractorData) {
     printf("\n %s.%s\n", descriptionApp,contractorData);
 }
 
 
 void printfArr(int size, struct Gas *arr) {
-    // printf("\n%-10s  \n%-10s \n%-10s \n%-10s", "Газ",)
+    printf("Газ            Температура          кДж       ккал\n");
 
-   for (int i = 0; i < size; i++) {
-    printf("%s\t\t%s\t\t%.2f\t\t%.2f \n", arr[i].name, arr[i].temperature, arr[i].heatCapacityKj, arr[i].heatCapacityCal);
+    for (int i = 0; i < size; i++) {
+        int chars = 0;
+       for (char *p = arr[i].name; *p != '\0'; p++) {
+           if((*p & 0xC0) != 0x80) {
+              chars++;
+           }
+    }
+    
+    printf("%s", arr[i].name);
+    for (int k = 0; k < 20 - chars ; k++) {
+        printf(" ");
+    }
+     
+
+    printf("%-15s%8.2f%8.2f \n", arr[i].temperature, arr[i].heatCapacityKj, arr[i].heatCapacityCal);
    }    
 
 }
 
 void scanfNewStruct(struct Gas *arr) {
     printf(" Введите название газа: ");
-    scanf("%s", arr->name);
+    scanf(" %49[^\n]", arr->name);
 
     printf("\n Введите температуру газа: ");
-    scanf("%s", arr->temperature);
+    scanf(" %s", arr->temperature);
    
     printf("\n Введите удельную теплоемкость газа в кДж: ");
-    scanf("%f", &arr->heatCapacityKj);
+    scanf(" %f", &arr->heatCapacityKj);
 
     printf("\n Введите удельную теплоемкость газа в ккал: ");
-    scanf("%f", &arr->heatCapacityCal);
+    scanf(" %f", &arr->heatCapacityCal);
 }
 
-void searchMinMaxHeatCapacity(struct Gas *arr, int size, int& minIdx, int& maxIdx) {
-  for (int i = 0; i < size; i++) {
+void searchMinMaxHeatCapacity(struct Gas *arr, int size, int &minIdx, int &maxIdx) {
+  for (int i = 1; i < size; i++) {
     if (arr[i].heatCapacityKj > arr[maxIdx].heatCapacityKj) {
         maxIdx = i;
     }
     
     if (arr[i].heatCapacityKj < arr[minIdx].heatCapacityKj) {
         minIdx = i;
-    }
-
-     
+    }  
   }
-
-
 }
 
 int main() {
     int arrSize = 20;
-    // float 
+    int countInitElementsInArr = 7;
     int maxIdx = 0;
     int minIdx = 0;
 
@@ -71,20 +76,17 @@ int main() {
      
     printfInfo("Программа для простейшей обработки газов","Выполнил Крутой A.И вариант 6 группа КФ-17");
 
-    // printf("\n Исходный массив");
-
     scanfNewStruct(&gases[5]);
-    // scanfNewStruct(&gases[6]);
+    scanfNewStruct(&gases[6]);
 
-    printfArr(6, gases);
+    printfArr(countInitElementsInArr, gases);
 
 
-    searchMinMaxHeatCapacity(gases, 6, minIdx, maxIdx);
+    searchMinMaxHeatCapacity(gases, countInitElementsInArr, minIdx, maxIdx);
 
     printf("\nСтрока с максимальной удельной теплоемкостью в кДж: ");
-    printf("%s\t\t%s\t\t%.2f\t\t%.2f \n", gases[maxIdx].name, gases[maxIdx].temperature, gases[maxIdx].heatCapacityKj, gases[maxIdx].heatCapacityCal);
+    printf("%s %s %.2f %.2f \n", gases[maxIdx].name, gases[maxIdx].temperature, gases[maxIdx].heatCapacityKj, gases[maxIdx].heatCapacityCal);
 
-
-
-    
+    printf("\nСтрока с минимальной удельной теплоемкостью в кДж: ");
+    printf("%s %s %.2f %.2f \n", gases[minIdx].name, gases[minIdx].temperature, gases[minIdx].heatCapacityKj, gases[minIdx].heatCapacityCal);
 }
